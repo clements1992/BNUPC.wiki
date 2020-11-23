@@ -4,7 +4,8 @@ The student must complete the following black box tests. The actual product and 
 
 Test No	Proposed Test	Data Entered	Expected Result	Actual Result	Comments
 01	Add Product	id = 111,
-Name = "Samsung Galaxy S10"	Product added		
+Name = "Samsung Galaxy S10"	Product added
+		
 02	Add Product	id = 112,
 Name = "Samsung Galaxy S20"	Product added		
 03	Add Product	id = 113,
