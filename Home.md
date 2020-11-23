@@ -2,7 +2,8 @@
 Black Box Testing (10 marks)
 The student must complete the following black box tests. The actual product and id can be changed
 
-Test No	Proposed Test	Data Entered	Expected Result	Actual Result	Comments
+Test No	       Proposed Test	   Data Entered 	Expected Result	                Actual Result           	Comments
+
 01	Add Product	id = 111,
 Name = "Samsung Galaxy S10"	Product added
 		
