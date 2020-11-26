@@ -15,8 +15,8 @@
 | 10 | Print All Products | Print Chosen | 4 products listed | All products printed | N/A |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Product ID 112, 9 units delivered | N/A |
 | 12 | Deliver Product<br/>(-ve amount) | id = 104,<br/>amount = -4 | Error Message | No error message, stock quantity not updated | Need to add a negative quantity error message |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
+| 13 | Sell Product | id = 108,<br/> amount = 2 | quantity = 8 | Quantity reduces by 1 | Need to add code to allow for more than 1 quantity to be sold |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Quantity reduces by 1 | Need to add code to allow for more than 1 quantity to be sold  |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
