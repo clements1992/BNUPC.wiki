@@ -3,7 +3,7 @@
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Apple Trainers" | Product added |Product Added  | N/A|
 | 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
 | 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
