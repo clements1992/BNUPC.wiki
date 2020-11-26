@@ -10,8 +10,8 @@
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | N/A |
 | 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "thisshouldntwork" | Error Message | This product has a duplicate ID | N/A |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Product Added | Need to add code to prevent blank input being accepted |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
+| 08 | Remove Product | id = 101| Product removed | You have removed product: 101 | N/A |
+| 09 | Remove Product<br/>(invalid ID) | id = 211| Error Message | This product has been deleted | Need to add code to prevent ID's not stored being deleted |
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
