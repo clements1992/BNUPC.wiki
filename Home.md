@@ -1,3 +1,5 @@
+IDE is saved in folder - myimages
+
 
 ### Black Box Testing (10 marks)
 *The student must complete the following black box tests.  The actual product and id can be changed*
