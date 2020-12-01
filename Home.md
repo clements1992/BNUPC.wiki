@@ -5,11 +5,11 @@ IDE is saved in folder - myimages
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Apple Trainers" | Product added |Product Added  | N/A|
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Trainers" | Product added | Product Added | N/A|
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added | N/A |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added | N/A |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | N/A |
+| 01 | Add Product | id = 111,<br/> Name = "Apple Trainers" | Product added |Product Added  | Product Added |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Trainers" | Product added | Product Added | Product Added |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Product Added | Product Added |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added | Product Added |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | Product Added |
 | 06 | Add Product<br/>(duplicate ID) | id = 115,<br/> name = "thisshouldntwork" | Error Message | This product has a duplicate ID | N/A |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Product not added | Please enter a valid word |
 | 08 | Remove Product | id = 101| Product removed | You have removed product: 101 | N/A |
