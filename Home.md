@@ -26,7 +26,11 @@ IDE is saved in folder - myimages
 
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+* Improve the rename function as it doesn't work
+* When selling a product it only reduces by one at a time
+* Add prices to the products
+* Change the colour to make the UI look better
+* Add code to adding a product so that the system automatically generates an ID
 
 
 
